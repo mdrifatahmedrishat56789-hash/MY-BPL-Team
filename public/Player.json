@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "playerType": "All-Rounder",
+    "rating": 95,
+    "battingStyle": "Left Hand Bat",
+    "bowlingStyle": "Left Arm Orthodox",
+    "price": "$120000",
+    "image": "https://i.ibb.co.com/x8H3L95n/sakib.webp"
+  },
+  {
+    "id": 2,
+    "name": "Tamim Iqbal",
+    "country": "Bangladesh",
+    "playerType": "Batsman",
+    "rating": 90,
+    "battingStyle": "Left Hand Bat",
+    "bowlingStyle": "None",
+    "price": "$100000",
+    "image": "https://i.ibb.co.com/ymdVLcnT/tamim.webp"
+  },
+  {
+    "id": 3,
+    "name": "Litton Das",
+    "country": "Bangladesh",
+    "playerType": "Wicket Keeper",
+    "rating": 88,
+    "battingStyle": "Right Hand Bat",
+    "bowlingStyle": "None",
+    "price": "$95000",
+    "image": "https://i.ibb.co.com/39BD43zt/liton.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Mushfiqur Rahim",
+    "country": "Bangladesh",
+    "playerType": "Wicket Keeper",
+    "rating": 91,
+    "battingStyle": "Right Hand Bat",
+    "bowlingStyle": "None",
+    "price": "$98000",
+    "image": "https://i.ibb.co.com/77sBbmh/musfiq.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Taskin Ahmed",
+    "country": "Bangladesh",
+    "playerType": "Bowler",
+    "rating": 86,
+    "battingStyle": "Right Hand Bat",
+    "bowlingStyle": "Right Arm Fast",
+    "price": "$85000",
+    "image": "https://i.ibb.co.com/LDdrqvSn/taskin.webp"
+  },
+  {
+    "id": 6,
+    "name": "Mustafizur Rahman",
+    "country": "Bangladesh",
+    "playerType": "Bowler",
+    "rating": 89,
+    "battingStyle": "Left Hand Bat",
+    "bowlingStyle": "Left Arm Fast",
+    "price": "$92000",
+    "image": "https://i.ibb.co.com/qLkJLXz9/images-1.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Mahmudullah Riyad",
+    "country": "Bangladesh",
+    "playerType": "All-Rounder",
+    "rating": 87,
+    "battingStyle": "Right Hand Bat",
+    "bowlingStyle": "Right Arm Off Break",
+    "price": "$90000",
+    "image": "https://i.ibb.co.com/Mx8r2bLr/riyad-b-20190627141100.webp"
+  },
+  {
+    "id": 8,
+    "name": "Afif Hossain",
+    "country": "Bangladesh",
+    "playerType": "All-Rounder",
+    "rating": 84,
+    "battingStyle": "Left Hand Bat",
+    "bowlingStyle": "Right Arm Off Break",
+    "price": "$80000",
+    "image": "https://i.ibb.co.com/4nHVVzJR/afif.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Towhid Hridoy",
+    "country": "Bangladesh",
+    "playerType": "Batsman",
+    "rating": 83,
+    "battingStyle": "Right Hand Bat",
+    "bowlingStyle": "None",
+    "price": "$78000",
+    "image": "https://i.ibb.co.com/fGXh19BM/hridoy.webp"
+  },
+  {
+    "id": 10,
+    "name": "Mehidy Hasan Miraz",
+    "country": "Bangladesh",
+    "playerType": "All-Rounder",
+    "rating": 88,
+    "battingStyle": "Right Hand Bat",
+    "bowlingStyle": "Right Arm Off Break",
+    "price": "$93000",
+    "image": "https://i.ibb.co.com/twnPqQjs/miraz.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Virat Kohli",
+    "country": "India",
+    "playerType": "Batsman",
+    "rating": 98,
+    "battingStyle": "Right Hand Bat",
+    "bowlingStyle": "Right Arm Medium",
+    "price": "$150000",
+    "image": "https://i.ibb.co.com/FbVjQqTY/kohli.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Rohit Sharma",
+    "country": "India",
+    "playerType": "Batsman",
+    "rating": 96,
+    "battingStyle": "Right Hand Bat",
+    "bowlingStyle": "Right Arm Off Break",
+    "price": "$145000",
+    "image": "https://i.ibb.co.com/yBV3BbJ1/images-2.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Hardik Pandya",
+    "country": "India",
+    "playerType": "All-Rounder",
+    "rating": 92,
+    "battingStyle": "Right Hand Bat",
+    "bowlingStyle": "Right Arm Fast Medium",
+    "price": "$135000",
+    "image": "https://i.ibb.co.com/9mhNTYsY/hardik.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Jasprit Bumrah",
+    "country": "India",
+    "playerType": "Bowler",
+    "rating": 97,
+    "battingStyle": "Right Hand Bat",
+    "bowlingStyle": "Right Arm Fast",
+    "price": "$148000",
+    "image": "https://i.ibb.co.com/5XgF6X1h/bumrah.webp"
+  },
+  {
+    "id": 15,
+    "name": "Babar Azam",
+    "country": "Pakistan",
+    "playerType": "Batsman",
+    "rating": 97,
+    "battingStyle": "Right Hand Bat",
+    "bowlingStyle": "Right Arm Off Break",
+    "price": "$142000",
+    "image": "https://i.ibb.co.com/k2m4Qdc9/azam.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Shaheen Afridi",
+    "country": "Pakistan",
+    "playerType": "Bowler",
+    "rating": 91,
+    "battingStyle": "Left Hand Bat",
+    "bowlingStyle": "Left Arm Fast",
+    "price": "$120000",
+    "image": "https://i.ibb.co.com/zHG6dCf1/afridi.webp"
+  },
+  {
+    "id": 17,
+    "name": "Jos Buttler",
+    "country": "England",
+    "playerType": "Wicket Keeper",
+    "rating": 94,
+    "battingStyle": "Right Hand Bat",
+    "bowlingStyle": "None",
+    "price": "$132000",
+    "image": "https://i.ibb.co.com/4RMhKnd1/jos.webp"
+  },
+  {
+    "id": 18,
+    "name": "Ben Stokes",
+    "country": "England",
+    "playerType": "All-Rounder",
+    "rating": 93,
+    "battingStyle": "Left Hand Bat",
+    "bowlingStyle": "Right Arm Fast Medium",
+    "price": "$138000",
+    "image": "https://i.ibb.co.com/kVmn6ttq/stokes.jpg"
+  },
+  {
+    "id": 19,
+    "name": "David Warner",
+    "country": "Australia",
+    "playerType": "Batsman",
+    "rating": 90,
+    "battingStyle": "Left Hand Bat",
+    "bowlingStyle": "Leg Break",
+    "price": "$118000",
+    "image": "https://i.ibb.co.com/p678HyV3/warner.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Pat Cummins",
+    "country": "Australia",
+    "playerType": "Bowler",
+    "rating": 95,
+    "battingStyle": "Right Hand Bat",
+    "bowlingStyle": "Right Arm Fast",
+    "price": "$140000",
+    "image": "https://i.ibb.co.com/XxtLnkvw/pat.jpg"
+  }
+]
